@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides automated login functionality for `http://localhost` using predefined credentials. This server is designed to work with browser automation tools like the Playwright MCP server.
 
+<a href="https://glama.ai/mcp/servers/@nieperdragon/custom_mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@nieperdragon/custom_mcp/badge" alt="Login Server MCP server" />
+</a>
+
 ## Features
 
 - **Automated Login**: Provides tools to perform login operations with predefined credentials
